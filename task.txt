@@ -1,0 +1,626 @@
+Based on the job description and the interview process shared by IRT Digital Analytics Solutions (The Icon Group), this interview will primarily evaluate your capabilities in SQL, Power BI, Data Engineering, analytical thinking and communication.
+
+Considering your current Associate Analyst experience and hands-on projects involving Azure Data Factory, Databricks, PySpark, dbt, Airflow and SQL, the position aligns well with your transition into Data Engineering.
+
+However, Power BI and DAX should be your highest preparation priorities, alongside SQL. This is a Data & BI Consultant position, not exclusively a Data Engineer position.
+
+Important: The interview invitation mentions 16–17 October 2026, which has already passed. Confirm the updated interview date with HR.
+
+The following questions are predicted from the job description and interview structure, not verified previous company interview questions.
+Round 1: MCQ Test Round
+1. SQL (Very High Priority)
+1. What is the difference between WHERE and HAVING?
+2. What is the difference between DELETE, DROP and TRUNCATE?
+3. What is the difference between UNION and UNION ALL?
+4. What is the difference between INNER JOIN and LEFT JOIN?
+5. What happens when duplicate records exist in both joining tables?
+6. What is the difference between COUNT(*), COUNT(column) and COUNT(DISTINCT column)?
+7. What is the logical execution order of a SQL query?
+8. What is the difference between RANK, DENSE_RANK and ROW_NUMBER?
+9. What is the difference between a CTE and a subquery?
+10. What is a correlated subquery?
+11. What is the difference between a primary key and a unique key?
+12. What is a foreign key?
+13. What is database normalization?
+14. What is denormalization?
+15. What is an index, and how does it improve query performance?
+16. What is the difference between clustered and non-clustered indexes?
+17. What is the purpose of COALESCE()?
+18. What is the difference between LEAD() and LAG()?
+19. What are ACID properties?
+20. What is the difference between a view and a materialized view?
+21. What is the difference between GROUP BY and PARTITION BY?
+22. How does SQL handle NULL values?
+23. What is the difference between EXISTS and IN?
+24. What is a self join?
+25. What is the difference between OLTP and OLAP?
+2. Power BI and DAX (Very High Priority)
+1. What is Power BI?
+2. What are the different components of Power BI?
+3. What is the difference between Power BI Desktop and Power BI Service?
+4. What is Power Query?
+5. What is DAX?
+6. What is the difference between Power Query and DAX?
+7. What is the difference between a calculated column and a measure?
+8. What is the difference between SUM() and SUMX()?
+9. What is the purpose of CALCULATE()?
+10. What is the purpose of FILTER()?
+11. What is row context?
+12. What is filter context?
+13. What is context transition in DAX?
+14. What is the difference between ALL() and ALLSELECTED()?
+15. What is the difference between Import Mode and DirectQuery?
+16. What is a live connection?
+17. What is Row-Level Security (RLS)?
+18. What is a Power BI Gateway?
+19. What is the difference between a slicer and a filter?
+20. What is the difference between a dashboard and a report?
+21. What is cardinality in Power BI relationships?
+22. What is cross-filter direction?
+23. What is an active and inactive relationship?
+24. What is incremental refresh?
+25. What is the purpose of RELATED() and RELATEDTABLE()?
+26. What is the difference between Merge and Append in Power Query?
+27. What is query folding?
+28. What is the difference between Pivot and Unpivot?
+29. What are time intelligence functions?
+30. What is the purpose of DIVIDE() instead of the division operator?
+3. Data Engineering and Data Warehousing
+1. What is the difference between ETL and ELT?
+2. What is a data pipeline?
+3. What is a data warehouse?
+4. What is the difference between a data lake and a data warehouse?
+5. What is a data lakehouse?
+6. What is Medallion Architecture?
+7. What are fact and dimension tables?
+8. What is the difference between Star Schema and Snowflake Schema?
+9. What is a surrogate key?
+10. What is a natural key?
+11. What is Slowly Changing Dimension (SCD)?
+12. What is the difference between SCD Type 1 and Type 2?
+13. What is Change Data Capture (CDC)?
+14. What is the difference between full load and incremental load?
+15. What is the difference between batch and stream processing?
+16. What is data orchestration?
+17. What is data partitioning?
+18. What is data granularity?
+19. What is data lineage?
+20. What is the difference between structured, semi-structured and unstructured data?
+4. Python
+1. What is the difference between a list and a tuple?
+2. What is the difference between a dictionary and a set?
+3. What are mutable and immutable data types?
+4. What is list comprehension?
+5. What is a lambda function?
+6. What is exception handling?
+7. What is the difference between is and ==?
+8. What is Pandas?
+9. What is the difference between loc and iloc?
+10. How do you handle missing values in Pandas?
+11. What is the difference between merge() and concat()?
+12. What is the purpose of groupby()?
+13. How do you remove duplicate records from a DataFrame?
+14. What is the difference between Pandas and NumPy?
+15. What is the difference between Pandas and PySpark?
+5. Azure and Microsoft Fabric
+1. What is Microsoft Azure?
+2. What is Azure Data Factory?
+3. What is Azure Databricks?
+4. What is Azure Data Lake Storage Gen2?
+5. What is the difference between Blob Storage and ADLS Gen2?
+6. What is a linked service in ADF?
+7. What is Integration Runtime?
+8. What is Microsoft Fabric?
+9. What is OneLake?
+10. What is the difference between a Fabric Lakehouse and Warehouse?
+11. What is Power Automate?
+12. What is Power Apps?
+6. AI/ML and Generative AI
+1. What is the difference between AI, ML and Deep Learning?
+2. What is supervised learning?
+3. What is unsupervised learning?
+4. What is the difference between classification and regression?
+5. What is overfitting and underfitting?
+6. What is Generative AI?
+7. What is an LLM?
+8. What is RAG?
+9. What is prompt engineering?
+10. What is AI hallucination?
+7. Logical Reasoning and Quantitative Aptitude
+Practice aptitude test
+
+8/8 answered
+
+
+1. Find the next number: 2, 6, 12, 20, 30, ?
+
+36
+
+40
+
+42
+
+48
+
+Correct. The differences are 4, 6, 8, 10 and 12.
+
+
+2. A product costs ₹800. Its price increases by 25% and then decreases by 20%. What is the final price?
+
+₹760
+
+₹800
+
+₹840
+
+₹1,000
+
+Correct. 800 × 1.25 × 0.8 = 800.
+
+
+3. Five employees complete a task in 12 days. How many days would 10 equally productive employees take?
+
+4 days
+
+6 days
+
+8 days
+
+10 days
+
+Correct. Total work is 60 employee-days.
+
+
+4. Find the average of 12, 18, 24, 30 and 36.
+
+22
+
+24
+
+26
+
+28
+
+Correct. 120 ÷ 5 = 24.
+
+
+5. Revenue increases from ₹80,000 to ₹1,00,000. What is the growth percentage?
+
+20%
+
+25%
+
+30%
+
+40%
+
+Correct. 20,000 ÷ 80,000 × 100 = 25%.
+
+
+6. All data engineers are technical professionals. Some technical professionals are analysts. Are all data engineers necessarily analysts?
+
+Yes
+
+No
+
+Cannot be determined
+
+Correct. The premises do not establish that relationship.
+
+
+7. The ratio of male to female employees is 3:2. There are 150 employees. How many are female?
+
+50
+
+60
+
+75
+
+90
+
+Correct. 150 × 2/5 = 60.
+
+
+8. Find the odd one out.
+
+SQL
+
+Python
+
+Java
+
+Power BI
+
+Correct. Power BI is a BI platform; the others are languages.
+
+Score: 8/8
+
+Reset test
+
+Also prepare number series, percentages, profit and loss, probability, time and work, syllogisms, coding-decoding, blood relations and data interpretation.
+8. Verbal Ability
+1. Identify the grammatical error in a sentence.
+2. Choose the correct synonym or antonym.
+3. Fill in the blanks with appropriate prepositions.
+4. Convert active voice into passive voice.
+5. Convert direct speech into indirect speech.
+6. Rearrange sentences into a meaningful paragraph.
+7. Answer questions based on reading comprehension.
+8. Identify the correct tense.
+9. Choose the grammatically correct sentence.
+10. Identify subject-verb agreement errors.
+
+Round 2: HR Communication Round
+This round will assess your communication skills, confidence, professional background, career objectives and suitability for a client-facing consulting role.
+Introduction and background
+1. Tell me about yourself.
+2. Walk me through your resume.
+3. Tell me about your educational background.
+4. What are your current roles and responsibilities?
+5. Describe your experience as an Associate Analyst.
+6. What does your typical working day look like?
+7. What tools do you use in your current organization?
+8. What is your biggest professional achievement?
+9. What are your strengths and weaknesses?
+10. How do you keep yourself updated with new technologies?
+Career and job-switch questions
+11. Why are you looking for a job change?
+12. Why do you want to transition into Data Engineering?
+13. Why did you transition from Full Stack Development to the data domain?
+14. Why are you interested in a Data & BI Consultant position?
+15. Why do you want to join IRT Digital Analytics Solutions?
+16. What do you know about our organization?
+17. Why should we hire you?
+18. Where do you see yourself in the next five years?
+19. Are you comfortable working on Power BI projects rather than exclusively Data Engineering projects?
+20. Are you comfortable learning Qlik and Microsoft Fabric?
+Behavioural and situational questions
+21. Tell me about a challenging problem you solved.
+22. Describe a situation where you worked under pressure.
+23. How do you handle multiple deadlines?
+24. How do you communicate technical concepts to non-technical stakeholders?
+25. How do you handle disagreements with team members?
+26. Tell me about a mistake you made and what you learned.
+27. How do you handle constructive feedback?
+28. Are you comfortable interacting directly with clients?
+29. What would you do if a client frequently changed their requirements?
+30. How would you handle a task involving unfamiliar technology?
+Employment-related questions
+31. What is your current CTC?
+32. What is your expected CTC?
+33. What is your notice period?
+34. Are you comfortable working from the Noida office?
+35. Are you currently interviewing with other organizations?
+36. How soon can you join?
+
+Round 3: Technical Interview
+This is likely to be the most important elimination round. Expect theoretical questions, practical SQL queries, project discussions and business scenarios.
+1. Practical SQL coding questions
+No.	Interview question	Difficulty
+1	Find the second-highest salary.	Easy
+2	Find the Nth-highest salary.	Medium
+3	Identify duplicate records in a table.	Easy
+4	Delete duplicates while retaining one record.	Medium
+5	Find employees earning more than their managers.	Medium
+6	Find employees earning above their department's average salary.	Medium
+7	Find the top three salaries in each department.	Medium
+8	Find customers who have never placed an order.	Easy
+9	Find the highest-selling product in each category.	Medium
+10	Calculate cumulative revenue using window functions.	Medium
+11	Calculate month-over-month revenue growth.	Medium
+12	Calculate year-over-year revenue growth.	Medium
+13	Find customers who placed orders on consecutive days.	Hard
+14	Find employees who do not belong to any department.	Easy
+15	Find the latest transaction for each customer.	Medium
+16	Calculate a seven-day rolling average of sales.	Medium
+17	Find the first and last order of every customer.	Medium
+18	Convert rows into columns using conditional aggregation.	Medium
+19	Calculate each product's percentage contribution to total revenue.	Medium
+20	Find customers who purchased every available product.	Hard
+21	Identify missing dates in a transaction table.	Hard
+22	Calculate monthly customer retention.	Hard
+23	Find the median salary of employees.	Medium
+24	Identify consecutive login streaks.	Hard
+25	Find products whose revenue declined for three consecutive months.	Hard
+
+2. SQL scenario-based questions
+1. A SQL query takes 15 minutes to execute. How would you optimize it?
+2. A LEFT JOIN increases the number of records unexpectedly. Why?
+3. How would you identify duplicate records across multiple columns?
+4. How would you handle NULL values during aggregation?
+5. How would you validate data between source and target tables?
+6. When would you use a window function instead of GROUP BY?
+7. How would you implement incremental loading using SQL?
+8. How would you implement SCD Type 2 using SQL?
+9. How would you investigate a mismatch between source and target revenue?
+10. How would you design a table containing millions of transaction records?
+3. Practical Power BI and DAX questions
+You should be able to write the DAX expressions for each of these without relying on AI tools.
+No.	Practical question	Concept
+1	Calculate total sales.	SUM
+2	Calculate revenue using quantity and unit price.	SUMX
+3	Calculate total profit.	Measures
+4	Calculate profit margin percentage.	DIVIDE
+5	Calculate distinct customer count.	DISTINCTCOUNT
+6	Calculate sales for a specific region.	CALCULATE
+7	Calculate sales for the previous month.	PREVIOUSMONTH
+8	Calculate previous-year sales.	SAMEPERIODLASTYEAR
+9	Calculate YoY growth percentage.	Time intelligence
+10	Calculate month-over-month growth.	Time intelligence
+11	Calculate year-to-date revenue.	TOTALYTD
+12	Calculate cumulative sales.	FILTER, CALCULATE
+13	Rank products by revenue.	RANKX
+14	Calculate percentage contribution to total sales.	ALL
+15	Calculate sales using an inactive relationship.	USERELATIONSHIP
+16	Create a dynamic measure based on user selection.	SELECTEDVALUE, SWITCH
+17	Calculate average order value.	DIVIDE, DISTINCTCOUNT
+18	Calculate sales for the top five customers.	TOPN
+
+4. Power BI scenario-based questions
+1. Your Power BI dashboard is taking too long to load. How would you optimize it?
+2. Your dashboard displays incorrect total sales. How would you troubleshoot it?
+3. How would you build a dashboard for a retail organization?
+4. How would you connect Power BI with SQL Server?
+5. How would you implement dynamic Row-Level Security?
+6. How would you configure scheduled data refresh?
+7. What would you do if a scheduled refresh failed?
+8. How would you handle many-to-many relationships?
+9. Why is Star Schema preferred in Power BI?
+10. How would you handle a dataset containing 100 million records?
+11. How would you create a dynamic date table?
+12. How would you design a dashboard for senior management?
+13. How would you handle inconsistent data types in Power Query?
+14. When would you choose DirectQuery over Import Mode?
+15. How would you validate dashboard figures against the source database?
+5. Data Modelling and Data Warehousing
+1. Design a Star Schema for an e-commerce organization.
+2. What is the grain of a fact table?
+3. What are additive, semi-additive and non-additive measures?
+4. What is a factless fact table?
+5. What is a conformed dimension?
+6. What is a degenerate dimension?
+7. How would you generate surrogate keys?
+8. How would you maintain historical customer information?
+9. How would you handle late-arriving dimensions?
+10. How would you prevent duplicate records in dimension tables?
+11. Can a fact table contain multiple foreign keys?
+12. How would you handle missing dimension keys?
+13. What happens when a fact table joins with non-unique dimension records?
+14. How would you model customers with multiple addresses?
+15. What is the difference between transactional and periodic snapshot fact tables?
+Practice data modelling scenario
+Design a Star Schema for a retail sales system.Follow-up questions
+- What is the grain of factSales?
+- Why are surrogate keys used?
+- How would you implement SCD Type 2 for dimCustomer?
+- How would you prevent revenue duplication during joins?
+
+6. Azure Data Factory
+Since you have hands-on experience with ADF, expect deeper questions if it is mentioned on your resume.
+1. Explain the architecture of Azure Data Factory.
+2. What is the difference between a pipeline, activity and dataset?
+3. What is the difference between Copy Activity and Mapping Data Flow?
+4. What are the different types of Integration Runtime?
+5. What is Self-Hosted Integration Runtime?
+6. How do you connect an on-premises database to Azure?
+7. What is the difference between parameters and variables?
+8. What is Lookup Activity?
+9. What is Get Metadata Activity?
+10. What is ForEach Activity?
+11. What is the difference between schedule and tumbling window triggers?
+12. How would you implement incremental loading using a watermark?
+13. How would you build a metadata-driven pipeline?
+14. How would you implement error handling and retry mechanisms?
+15. How would you monitor failed pipelines?
+16. How would you securely manage credentials using Azure Key Vault?
+17. What is Managed Identity?
+18. How would you implement CI/CD in Azure Data Factory?
+7. Databricks and PySpark
+1. What is Apache Spark?
+2. What is the difference between Spark and PySpark?
+3. Explain Spark architecture.
+4. What are drivers and executors?
+5. What is lazy evaluation?
+6. What is the difference between transformations and actions?
+7. What are narrow and wide transformations?
+8. What is shuffling in Spark?
+9. What is the difference between repartition() and coalesce()?
+10. What is a broadcast join?
+11. What is data skew, and how would you handle it?
+12. What is Delta Lake?
+13. What is Delta Lake time travel?
+14. What is the difference between managed and external tables?
+15. What is Unity Catalog?
+16. What is the difference between Parquet and Delta formats?
+17. What is the purpose of OPTIMIZE and VACUUM?
+18. How would you perform an upsert using Delta MERGE?
+19. How would you remove duplicate records using PySpark?
+20. How would you implement Medallion Architecture in Databricks?
+8. dbt and Apache Airflow
+1. What is dbt, and why is it used?
+2. What is the difference between dbt and ADF?
+3. What are dbt materializations?
+4. What are incremental models in dbt?
+5. What are dbt snapshots?
+6. What are dbt macros?
+7. What is the difference between ref() and source()?
+8. What are generic and singular tests in dbt?
+9. What is Apache Airflow?
+10. What is a DAG?
+11. What are operators and sensors?
+12. How do you manage task dependencies?
+13. What is the difference between catchup and backfill?
+14. How do you handle failed tasks in Airflow?
+15. How would you orchestrate Databricks and dbt using Airflow?
+9. Qlik and Microsoft Fabric
+Since both technologies are mentioned in the job description, prepare at least their fundamentals.
+1. What is Qlik Sense?
+2. What is the difference between Qlik Sense and Power BI?
+3. What is the associative data model in Qlik?
+4. What are synthetic keys in Qlik?
+5. What is Set Analysis in Qlik?
+6. What is Microsoft Fabric?
+7. What are the different workloads in Microsoft Fabric?
+8. What is OneLake?
+9. What is Direct Lake mode?
+10. What is the difference between Azure Data Factory and Data Factory in Microsoft Fabric?
+10. Resume and project-based questions (Extremely Important)
+These questions are specifically relevant to your technical background.
+1. Explain your end-to-end Data Engineering project.
+2. Why did you choose Azure Data Factory for data ingestion?
+3. Why did you choose Databricks for data transformation?
+4. Explain your NYC Taxi Data Engineering project.
+5. Explain your RideShare Data Engineering project.
+6. What transformations did you perform in the Silver layer?
+7. What business-level aggregations did you perform in the Gold layer?
+8. How did you implement incremental data ingestion?
+9. How did you implement CDC?
+10. How did you implement SCD Type 2 using dbt snapshots?
+11. How did you handle schema changes?
+12. How did you validate data quality across different layers?
+13. How did you orchestrate your pipeline?
+14. What happens if your pipeline fails halfway through execution?
+15. How would you make your pipeline idempotent?
+16. How did you configure external storage in Databricks?
+17. What challenges did you face while building your projects?
+18. How did you resolve Azure storage permission errors?
+19. How would you scale your project to process 100 million records daily?
+20. Which technologies have you used professionally and which have you used in personal projects?
+End-to-end architecture you should be able to explain
+Illustrative architecture combining your technical skills with the BI requirements of this role. Only claim components you have actually implemented.
+
+Round 4: Final / Managerial Interview
+This round will likely focus on business understanding, ownership, consulting capabilities, decision-making and overall suitability.
+Business and consulting questions
+1. How would you gather requirements from a client who wants a sales dashboard?
+2. How would you identify relevant KPIs for a retail business?
+3. How would you translate business requirements into technical requirements?
+4. What would you do if a client's requirements were unclear?
+5. How would you explain a data pipeline to a non-technical client?
+6. How would you prioritize multiple client requirements?
+7. How would you ensure the accuracy of a dashboard before delivering it?
+8. What would you do if two departments reported different revenue figures?
+9. How would you handle sensitive customer information?
+10. How would you measure the success of a BI solution?
+Technical decision-making questions
+11. When would you recommend Power BI instead of Qlik?
+12. When would you recommend ETL instead of ELT?
+13. When would you recommend a data warehouse instead of a data lake?
+14. How would you design a cost-effective analytics solution?
+15. How would you choose between Azure Databricks and Microsoft Fabric?
+16. What would you do if a production pipeline failed before a client meeting?
+17. How would you handle poor-quality source data?
+18. How would you design a solution that scales as data volume increases?
+19. How would you ensure data governance and security?
+20. How would you introduce Generative AI into an existing analytics solution?
+Managerial and ownership questions
+21. Can you independently handle an end-to-end analytics project?
+22. How would you approach a project involving a technology you have never used?
+23. Tell me about a time when you took ownership of a problem.
+24. How would you handle an unrealistic project deadline?
+25. How would you manage a dissatisfied client?
+26. What value can you bring to our organization?
+27. Why should we select you over someone with more Power BI experience?
+28. Are you willing to work across BI, Data Engineering and AI projects?
+29. What are your long-term career goals?
+30. What are your expectations from this organization?
+
+Your preparation strategy
+Based on your existing technical background, I would allocate your preparation time as follows. These are recommended study allocations, not the company's official interview weightings.
+Power BI and DAX
+
+30%
+
+
+
+
+SQL
+
+25%
+
+
+
+
+Data modelling and ETL/ELT
+
+15%
+
+
+
+
+Azure, Databricks and PySpark
+
+10%
+
+
+
+
+Project explanations
+
+10%
+
+
+
+
+Aptitude and verbal ability
+
+5%
+
+
+
+
+HR, Qlik, Fabric and AI fundamentals
+
+5%
+
+
+
+
+
+7-day interview preparation plan
+Preparation checklist
+
+0/7 completed
+[ ] Day 1 – SQL fundamentals
+Joins, subqueries, CTEs, aggregation, NULL handling and indexes.
+
+[ ] Day 2 – Advanced SQL
+Window functions, ranking, rolling averages, MoM growth and 15 practical SQL problems.
+
+[ ] Day 3 – Power BI fundamentals
+Power Query, relationships, Star Schema, Import Mode, DirectQuery, RLS and refresh.
+
+[ ] Day 4 – Advanced DAX
+CALCULATE, SUMX, FILTER, ALL, row context, filter context and time intelligence.
+
+[ ] Day 5 – Data Engineering
+ADF, Databricks, PySpark, SCD, CDC, incremental loading and data warehousing.
+
+[ ] Day 6 – Practical project
+Build a Power BI dashboard using Gold-layer data. Revise project architecture, Qlik and Fabric.
+
+[ ] Day 7 – Mock interview
+SQL MCQs, aptitude, verbal ability, HR questions and managerial scenarios.
+
+Where you are most likely to struggle
+Skill	Estimated readiness
+SQL	Strong
+Azure Data Factory	Strong
+Databricks and PySpark	Strong
+ETL/ELT concepts	Strong
+Data modelling	Needs revision
+Power BI	Needs preparation
+Advanced DAX	High priority
+Qlik	Not established
+Microsoft Fabric	Not established
+Client-facing consulting	Not assessed
+
+These estimates are based on your previous project discussions, not a formal assessment of your proficiency.
+
+My recommendation: Don't start another Data Engineering project before this interview. Instead, extend your existing Azure Databricks project by connecting its Gold-layer tables to Power BI, creating a semantic model, writing 15–20 DAX measures and building an interactive business dashboard.
+
+That will address the most significant gap between your existing Data Engineering portfolio and the requirements of this Data & BI Consultant position.
+
+
+
+MAIN TASK : BUILD A TODO APPLICATION IN WHICH ALL THESE SECTION TOPICS ARE LISTED WITH OPENAI OSS MODEL - TAKE THE OPENAI OSS MODEL REFERENCE FROM THIS PROJECT : C:\Users\dell\Desktop\Ubaid_Work\Repos\kand-cb
