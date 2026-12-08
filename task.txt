@@ -622,5 +622,4 @@ My recommendation: Don't start another Data Engineering project before this inte
 That will address the most significant gap between your existing Data Engineering portfolio and the requirements of this Data & BI Consultant position.
 
 
-
-MAIN TASK : BUILD A TODO APPLICATION IN WHICH ALL THESE SECTION TOPICS ARE LISTED WITH OPENAI OSS MODEL - TAKE THE OPENAI OSS MODEL REFERENCE FROM THIS PROJECT : C:\Users\dell\Desktop\Ubaid_Work\Repos\kand-cb
+groq api key : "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"
